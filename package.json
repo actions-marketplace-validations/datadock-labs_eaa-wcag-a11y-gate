@@ -1,0 +1,52 @@
+{
+  "name": "@datadock-labs/eaa-wcag-a11y-gate",
+  "version": "1.0.0",
+  "description": "Zero-browser EAA (EN 301 549) & WCAG 2.2 static accessibility gate for HTML, JSX/TSX, Vue, Svelte, Razor & Angular with VPAT/ACR evidence & SARIF 2.1.0.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "eaa-a11y-gate": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "wcag-2-2",
+    "eaa",
+    "en-301-549",
+    "vpat",
+    "acr",
+    "static-analysis",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/eaa-wcag-a11y-gate.git"
+  },
+  "homepage": "https://datadock-labs.github.io/",
+  "bugs": {
+    "url": "https://datadock-labs.github.io/support.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
